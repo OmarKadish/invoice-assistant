@@ -1,0 +1,27 @@
+====================================================================
+                             INVOICE
+====================================================================
+From:                               Invoice #:     INV-2026-0104
+Northshore Web & Print Co.          Invoice Date:  2026-12-04
+145 Ouellette Ave, Suite 300        Due Date:      2027-01-03
+Windsor, ON N9A 4H5                 Terms:         Net 30
+billing@northshoreweb.example
+
+Bill To:
+Lakeview Hardware Ltd.
+880 Tecumseh Rd E
+Windsor, ON N8X 2M9
+
+ITEM / DESCRIPTION                        QTY     UNIT PRICE      TOTAL
+--------------------------------------------------------------------
+Website Maintenance (Dec 2026)             1       $250.00    $250.00
+Custom Counter Signage (24x36 in)          4        $45.00    $180.00
+--------------------------------------------------------------------
+Subtotal:                                                      $430.00
+HST (13%):                                                      $55.90
+--------------------------------------------------------------------
+TOTAL DUE (CAD):                                               $485.90
+
+Payment Instructions:
+Send Interac e-Transfer to payments@northshoreweb.example and
+reference INV-2026-0104. Thank you for your business!

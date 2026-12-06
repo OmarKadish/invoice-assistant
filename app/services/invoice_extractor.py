@@ -46,3 +46,23 @@ def extract_invoice_from_file(file_path: str | Path) -> InvoiceData:
 
     invoice_text = path.read_text(encoding="utf-8")
     return extract_invoice_from_text(invoice_text)
+
+
+def extract_invoices_from_directory(
+    directory: str | Path = "sample_documents",
+    pattern: str = "*.txt",
+) -> dict[str, InvoiceData]:
+    folder = Path(directory)
+    if not folder.exists():
+        raise FileNotFoundError(f"Directory not found: {folder}")
+
+    results: dict[str, InvoiceData] = {}
+    for file_path in sorted(folder.glob(pattern)):
+        if not file_path.is_file():
+            continue
+        invoice_text = file_path.read_text(encoding="utf-8").strip()
+        if not invoice_text:
+            continue
+        results[file_path.name] = extract_invoice_from_text(invoice_text)
+
+    return results

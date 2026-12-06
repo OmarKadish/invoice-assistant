@@ -1,0 +1,5 @@
+Vendor: Riverfront Bakery & Catering
+Receipt / Invoice: RB-771
+Date: Nov 28, 2026
+Coffee & pastries for workshop: $64.00
+Total: $64.00 USD
