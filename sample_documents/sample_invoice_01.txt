@@ -1,0 +1,18 @@
+INVOICE
+
+From:
+Great Lakes Cloud & Print Ltd.
+420 Ouellette Ave, Suite 300
+Windsor, ON N9A 1B7
+
+Invoice Number: GL-2026-0418
+Invoice Date: 2026-11-14
+Currency: CAD
+
+Items:
+1. Managed hosting setup (1 hr) - $95.00
+2. Branded invoice templates - $155.00
+
+Subtotal: $250.00
+HST (13%): $32.50
+Total Due: $282.50 CAD
